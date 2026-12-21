@@ -1,3 +1,4 @@
+// Program to calculate sum of first and last digits
 #include <stdio.h>
 int firstsumlast(int num , int *first , int *last )
 {
